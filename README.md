@@ -54,3 +54,11 @@ Best Model → Confusion Matrix + Report
 | **Matplotlib** | Data visualizations |
 | **Seaborn** | Advanced statistical visualizations |
 | **Scikit-learn** | ML models, preprocessing, evaluation |
+
+
+
+# 📄 Results
+- 3 models trained and compared on the same dataset
+- Models ranked by a weighted scoring system prioritising Recall and F1 Score
+- Best model selected based on Overall Score
+- Final evaluation includes Confusion Matrix and full Classification Report
