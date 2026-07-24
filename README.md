@@ -33,6 +33,7 @@ Train 3 Models
 Compare & Evaluate
      ↓
 Best Model → Confusion Matrix + Report
+```
 
 # 🤖 Models Compared
 
