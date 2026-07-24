@@ -44,4 +44,13 @@ Best Model → Confusion Matrix + Report
 | **Model 3** | Random Forest (`n_estimators = 200`) |
 
 
+# 🛠️ Tech Stack
 
+| Tool | Purpose |
+| :--- | :--- |
+| **Python** | Core programming language |
+| **Pandas** | Data loading, cleaning, manipulation |
+| **NumPy** | Numerical computation |
+| **Matplotlib** | Data visualizations |
+| **Seaborn** | Advanced statistical visualizations |
+| **Scikit-learn** | ML models, preprocessing, evaluation |
