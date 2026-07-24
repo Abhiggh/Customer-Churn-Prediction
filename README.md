@@ -15,12 +15,12 @@ File: WA_Fn-UseC_-Telco-Customer-Churn.csv
 
 
 # 🧠 ML Pipeline
+```text
 Load Dataset
      ↓
 Exploratory Data Analysis (EDA)
      ↓
-Data Cleaning
-(Fix TotalCharges, Drop nulls, Drop CustomerID)
+Data Cleaning (Fix TotalCharges, Drop nulls, Drop CustomerID)
      ↓
 Label Encoding (Categorical → Numbers)
      ↓
