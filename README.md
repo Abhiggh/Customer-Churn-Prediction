@@ -14,6 +14,25 @@ Source: Kaggle
 File: WA_Fn-UseC_-Telco-Customer-Churn.csv
 
 
+# 🧠 ML Pipeline
+Load Dataset
+     ↓
+Exploratory Data Analysis (EDA)
+     ↓
+Data Cleaning
+(Fix TotalCharges, Drop nulls, Drop CustomerID)
+     ↓
+Label Encoding (Categorical → Numbers)
+     ↓
+Train Test Split (70% Train / 30% Test)
+     ↓
+Feature Scaling (StandardScaler)
+     ↓
+Train 3 Models
+     ↓
+Compare & Evaluate
+     ↓
+Best Model → Confusion Matrix + Report
 
 # 🤖 Models Compared
 
