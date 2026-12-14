@@ -90,7 +90,6 @@ best_model = models[best_model_name]
 
 st.title("📉 Customer Churn Prediction")
 st.write("Estimate whether a telecom customer is likely to leave based on their service and account details.")
-st.caption("This app trains the project models on the included Telco Customer Churn dataset. Predictions are estimates, not guarantees.")
 
 tab_predict, tab_models, tab_data = st.tabs(["Predict Churn", "Model Comparison", "Dataset"])
 
@@ -159,5 +158,3 @@ with tab_data:
     st.dataframe(data.head(100), use_container_width=True)
     st.caption("Preview shows the first 100 cleaned records. Customer IDs are excluded from modeling.")
 
-st.divider()
-st.caption("Built with Python, Streamlit and scikit-learn.")
