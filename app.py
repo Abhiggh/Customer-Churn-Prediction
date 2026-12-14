@@ -140,7 +140,7 @@ with tab_predict:
             st.write("Consider reviewing contract options, service issues, and customer support needs.")
         else:
             st.success(f"Predicted: Likely to stay — {(1-probability):.1%} estimated probability of staying")
-        st.caption(f"Selected model: {best_model_name}. The probability is a model estimate.")
+        st.caption(f"Selected model: {best_model_name}.")
 
 with tab_models:
     st.subheader("Test-set model comparison")
