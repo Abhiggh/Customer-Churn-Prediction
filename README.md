@@ -1,4 +1,6 @@
-# 📉 Customer Churn Prediction
+<h1 align="center">📉 Customer Churn Prediction</h1>
+<p align="center"> <a href="https://customerchurnprediction0110.streamlit.app/"><strong>🚀 Launch App</strong></a></p>
+
 A Machine Learning project that predicts whether a telecom customer will leave (churn) or stay using Logistic Regression and Random Forest 
 models. Includes full EDA, data preprocessing, model comparison, and evaluation.
 
