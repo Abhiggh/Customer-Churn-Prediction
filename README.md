@@ -24,11 +24,6 @@ This project trains and compares three classification models on the Telco Custom
 
 ---
 
-## 🚀 Live Demo
-
-> 🔗 **[Open the live app](#)** &nbsp;<!-- replace # with your Streamlit Community Cloud link -->
-
----
 
 ## 📸 Screenshots
 
@@ -137,9 +132,7 @@ Customer-Churn-Prediction/
 ├── app.py                                # Streamlit app: training, comparison, prediction
 ├── Customer_churn.ipynb                  # EDA and model experiments
 ├── WA_Fn-UseC_-Telco-Customer-Churn.csv  # Dataset
-├── requirements.txt                      # Python dependencies
-├── docs/
-│   └── screenshots/                      # App screenshots used in this README
+├── requirements.txt                      # Python dependencies                  
 └── README.md
 ```
 
@@ -167,15 +160,7 @@ Customer-Churn-Prediction/
 
 ---
 
-## 👤 Author
 
-**Abhijeet Srichandan**
-Computer Science Engineering graduate · Python · Machine Learning · Generative AI
-
-[![GitHub](https://img.shields.io/badge/GitHub-Abhiggh-181717?logo=github)](https://github.com/Abhiggh)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle) <!-- replace with your URL -->
-
----
 
 <div align="center">
 
