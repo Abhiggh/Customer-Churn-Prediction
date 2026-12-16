@@ -150,18 +150,6 @@ Customer-Churn-Prediction/
 
 ---
 
-## 🔭 Future Improvements
-
-- [ ] Add ROC-AUC and a confusion matrix to the app
-- [ ] Hyperparameter tuning with cross-validation
-- [ ] Explainability with SHAP or feature importances
-- [ ] Try gradient boosting (XGBoost / LightGBM)
-- [ ] Save the trained model with `joblib` to skip retraining on startup
-
----
-
-
-
 <div align="center">
 
 If you found this project useful, consider giving it a ⭐
