@@ -3,7 +3,7 @@
 # 📉 Customer Churn Prediction
 
 **An end-to-end machine learning app that predicts whether a telecom customer will stay or leave.**
-
+<p align="center"> <a href="https://customerchurnprediction0110.streamlit.app/"><strong>🚀 Launch App</strong></a></p>
 </div>
 
 ---
@@ -27,12 +27,14 @@ This project trains and compares three classification models on the Telco Custom
 
 ## 📸 Screenshots
 
-| Predict Churn | Model Comparison | Dataset Overview |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/predict.png" width="280"> | <img src="docs/screenshots/model-comparison.png" width="280"> | <img src="docs/screenshots/dataset.png" width="280"> |
-| Enter customer details and get an instant prediction | Compare all three models side by side | Explore the cleaned dataset and churn rate |
+| Enter customer details and get an instant prediction |
+| :---: |
+| <img width="1850" height="1406" alt="Customer_Churn_Prediction01" src="https://github.com/user-attachments/assets/975b0d96-e00a-4658-8f3d-0c542d051e3f" /> |
+| Compare all three models side by side |
+| <img width="1841" height="777" alt="Screenshot 2026-12-16 184042" src="https://github.com/user-attachments/assets/665e060b-9ba9-43ac-9416-ad2f01c82219" /> |
+| Explore the cleaned dataset and churn rate |
+| <img width="1862" height="1078" alt="Customer_Churn03" src="https://github.com/user-attachments/assets/90ae47ee-570e-4862-bb21-24252edb50d5" /> |
 
----
 
 ## 📊 Dataset
 
