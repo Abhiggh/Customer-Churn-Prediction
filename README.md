@@ -4,17 +4,6 @@
 
 **An end-to-end machine learning app that predicts whether a telecom customer will stay or leave.**
 
-[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-Data-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![Last Commit](https://img.shields.io/github/last-commit/Abhiggh/Customer-Churn-Prediction)](https://github.com/Abhiggh/Customer-Churn-Prediction/commits/main)
-[![Repo Size](https://img.shields.io/github/repo-size/Abhiggh/Customer-Churn-Prediction)](https://github.com/Abhiggh/Customer-Churn-Prediction)
-
-[Live Demo](#-live-demo) · [Screenshots](#-screenshots) · [Results](#-results) · [Quick Start](#-quick-start) · [Project Structure](#-project-structure)
-
-<img src="docs/screenshots/predict.png" alt="Customer Churn Prediction app" width="850">
-
 </div>
 
 ---
